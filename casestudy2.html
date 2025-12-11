@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Website</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eef7ff;
+        }
+
+        h1 {
+            text-align: center;
+            background: #0099cc;
+            color: white;
+            padding: 15px;
+        }
+
+        .box {
+            background: white;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 5px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            margin-top: 8px;
+            padding: 6px;
+        }
+
+        button {
+            background: #0099cc;
+            color: white;
+            border: none;
+            padding: 8px;
+            margin-top: 10px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .img-box {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .img-box img {
+            width: 80%;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #0099cc;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0099cc;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>City Hospital</h1>
+
+    <!-- Hospital Image -->
+    <div class="img-box">
+        <img src="hospital.jpg" alt="Hospital Image">
+    </div>
+
+    <!-- Nested List -->
+    <div class="box">
+        <h2>Our Departments (Nested List)</h2>
+        <ul>
+            <li>Cardiology
+                <ul>
+                    <li>Heart Checkup</li>
+                    <li>ECG</li>
+                    <li>Angiography</li>
+                </ul>
+            </li>
+            <li>Pediatrics
+                <ul>
+                    <li>Child Specialist</li>
+                    <li>Vaccination</li>
+                </ul>
+            </li>
+            <li>Orthopedics
+                <ul>
+                    <li>Bone Fracture</li>
+                    <li>Joint Pain</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- TABLE ADDED HERE -->
+    <div class="box">
+        <h2>Doctors Availability (Table)</h2>
+
+        <table>
+            <tr>
+                <th>Doctor Name</th>
+                <th>Department</th>
+                <th>Available Time</th>
+            </tr>
+            <tr>
+                <td>Dr. Kumar</td>
+                <td>Cardiology</td>
+                <td>10 AM - 1 PM</td>
+            </tr>
+            <tr>
+                <td>Dr. Priya</td>
+                <td>Pediatrics</td>
+                <td>2 PM - 6 PM</td>
+            </tr>
+            <tr>
+                <td>Dr. Arjun</td>
+                <td>Orthopedics</td>
+                <td>11 AM - 3 PM</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Appointment Form -->
+    <div class="box">
+        <h2>Book Appointment</h2>
+
+        <form>
+
+            <!-- Radio Button -->
+            <label>Patient Type:</label><br>
+            <input type="radio" name="type" value="new"> New Patient<br>
+            <input type="radio" name="type" value="old"> Existing Patient<br><br>
+
+            <!-- Checkbox -->
+            <label>Symptoms:</label><br>
+            <input type="checkbox" value="fever"> Fever<br>
+            <input type="checkbox" value="cold"> Cold / Cough<br>
+            <input type="checkbox" value="pain"> Body Pain<br>
+            <input type="checkbox" value="bp"> High Blood Pressure<br><br>
+
+            <!-- Dropdown -->
+            <label>Select Department:</label>
+            <select>
+                <option>Choose</option>
+                <option>Cardiology</option>
+                <option>Pediatrics</option>
+                <option>Orthopedics</option>
+                <option>General Medicine</option>
+            </select><br><br>
+
+            <!-- Text Inputs -->
+            <label>Your Name:</label>
+            <input type="text" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" required>
+
+            <label>Description:</label>
+            <textarea rows="3"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Second Form -->
+    <div class="box">
+        <h2>Feedback Form</h2>
+
+        <form>
+            <label>Your Feedback:</label>
+            <textarea rows="3" required></textarea>
+
+            <label>Rate Our Service:</label><br>
+            <input type="radio" name="rate" value="good"> Good<br>
+            <input type="radio" name="rate" value="average"> Average<br>
+            <input type="radio" name="rate" value="poor"> Poor<br><br>
+
+            <button type="submit">Send Feedback</button>
+        </form>
+    </div>
+
+</body>
+</html>
